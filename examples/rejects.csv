@@ -1,0 +1,8 @@
+"row_number","reasons","Name","Company","Email","Phone","Status","Joined","Notes","extra_cells"
+"5","Email: duplicate of row 2","Mira Vale","Blue Finch","mira@EXAMPLE.COM","","New","03/06/2026","Repeated entry",""
+"7","Email: invalid email address","Robin Glass","Amber Rail","robin.example.org","","Qualified","03/08/2026","Missing at sign",""
+"9","Name: required value is missing","","Mint Trail","mint@example.com","","New","03/09/2026","Incomplete",""
+"10","Joined: expected a valid date (%m/%d/%Y)","Luna Cedar","Gray Kite","luna@example.org","","Paused","02/29/2025","Not a leap year",""
+"12","Status: expected one of New, Qualified, Paused","Drew Fern","Slate Bell","drew@example.com","","Active","03/11/2026","Unknown status",""
+"20","Notes: exceeds 60 characters","Remy Thorn","Tidal Lamp","remy@example.org","","New","03/19/2026","This note exceeds the sixty character limit for a single import field.",""
+"24","Email: required value is missing; Status: expected one of New, Qualified, Paused; Joined: expected a valid date (%m/%d/%Y)","Blue Finch","Stone Elm","","","Invalid","04/31/2026","Multiple issues",""

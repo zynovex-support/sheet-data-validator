@@ -1,0 +1,42 @@
+Name,Company,Email,Phone,Status,Joined,Notes
+ Mira Vale ,Blue Finch, MIRA@example.com ,(202) 555-0101,New,03/04/2026, Requested brochure
+Kai North,Lime Loom,kai@example.org,202-555-0102,Qualified,03/05/2026,Follow up
+Noel Pike,Ivy Post,noel@example.com,,Paused,03/05/2026,=1+2
+Mira Vale,Blue Finch,mira@EXAMPLE.COM,,New,03/06/2026,Repeated entry
+Zoë Lake,Elm Ink,zoe@example.org,,New,03/07/2026,"Print, then file"
+Robin Glass,Amber Rail,robin.example.org,,Qualified,03/08/2026,Missing at sign
+Ari Bright,Sun Desk,ari@example.com,,New,03/08/2026,@review
+,Mint Trail,mint@example.com,,New,03/09/2026,Incomplete
+Luna Cedar,Gray Kite,luna@example.org,,Paused,02/29/2025,Not a leap year
+Ash Quartz,Paper Plum,ash@example.org,2025550103,New,03/10/2026,"Send catalog
+Include pricing"
+Drew Fern,Slate Bell,drew@example.com,,Active,03/11/2026,Unknown status
+Mira Vale,Blue Finch,vale@example.org,,New,03/12/2026,Check alternate inbox
+Idris Bloom,Oak Yard,idris@example.org,+1 202 555 0104,New,03/13/2026,International format
+Nia Harbor,Rust Loom,nia@example.com,,Qualified,03/14/2026,-review
+Sage Ivory,Glow Plate,sage@example.com,,New,03/15/2026,+priority
+Olive Reed,Frost Path,olive@example.org,,Paused,03/16/2026,Check next month
+Finn Dale,Kind Beam,finn@example.org,,New,03/17/2026,
+Jade Snow,Book Reef,jade@example.com,,New,03/18/2026,
+Remy Thorn,Tidal Lamp,remy@example.org,,New,03/19/2026,This note exceeds the sixty character limit for a single import field.
+Ren Field,Drift Page,ren@example.com,,Paused,03/20/2026,
+Tess Elm,Quartz Row,tess@example.org,,Qualified,03/21/2026,
+Léo Day,River Dawn,leo@example.com,,New,03/22/2026,
+Blue Finch,Stone Elm,,,Invalid,04/31/2026,Multiple issues
+Rae Crest,Aster Box,rae@example.org,,New,03/24/2026,
+Cal Birch,Neon Pine,cal@example.com,,Qualified,03/25/2026,
+Sky Rowan,Teal Grove,sky@example.org,,Paused,03/26/2026,
+Bryn Shore,Wax Pond,bryn@example.org,,New,03/27/2026,
+Reese Meadow,Flint Pot,reese@example.com,,New,03/28/2026,
+Sol Stone,Sea Spur,sol@example.org,,New,03/29/2026,
+Kit Moss,Leaf Pad,kit@example.com,,Qualified,03/30/2026,
+Alex Lily,Quiet Cone,alex@example.org,,New,03/31/2026,
+Ira Cloud,Pink Drum,ira@example.com,,New,04/01/2026,
+Kim Grove,Rain Loop,kim@example.org,,Paused,04/02/2026,
+Vale Hart,Pearl Line,vale.hart@example.com,,New,04/03/2026,
+Demi Peak,Tall Knot,demi@example.org,,New,04/04/2026,
+Ivy Knot,Gold Brick,ivy@example.com,,Qualified,04/05/2026,
+Sam Ocean,Star Cup,sam@example.org,,New,04/06/2026,
+Rin Bell,Soft Cedar,rin@example.com,,New,04/07/2026,
+Avery Tide,Leaf Net,avery@example.org,,New,04/08/2026,
+Jules Opal,Lilac Wax,jules@example.com,,Paused,04/09/2026,

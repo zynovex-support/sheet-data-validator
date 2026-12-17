@@ -1,0 +1,12 @@
+header_order: true
+duplicate_key: Email
+near_duplicate: [Name, Company]
+warn_formulas: true
+columns:
+  Name: {required: true, max_length: 50}
+  Company: {required: true}
+  Email: {required: true, type: email}
+  Phone: {type: phone}
+  Status: {required: true, enum: [New, Qualified, Paused]}
+  Joined: {type: date, date_format: '%m/%d/%Y'}
+  Notes: {max_length: 60}

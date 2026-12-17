@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheet-data-validator"
+version = "1.0.0"
+description = "Check spreadsheet exports before importing contacts into a CRM."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6"]
+xlsx = ["openpyxl>=3.1"]
+
+[project.scripts]
+sheet-validate = "sheet_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
